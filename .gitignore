@@ -1,6 +1,19 @@
+# Python virtual environment
 .venv/
+
+# Environment variables
 .env
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Confidential datasets and reports
 data/
-reports//Prathamesh_Week1.zip
+reports/
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# Project handover archive
+/Prathamesh_Week1.zip
